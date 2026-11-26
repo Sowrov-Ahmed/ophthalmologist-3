@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Call, WhatsApp or message the Nayan Eye & Vision Clinic care team for appointments, reports and surgery cost estimates.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="contact">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-alt" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]">
+          <span data-ui="eyebrow" data-reveal>Contact</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Talk to our <span data-ui="accent">care team</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5">Questions about an appointment, your reports or surgery costs? We reply within one working day.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Reach us -->
+    <section data-ui="section section-white" class="lg:pt-32">
+      <div data-ui="container">
+        <div id="contact-tiles" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <div data-ui="card" data-reveal class="p-6 sm:p-8">
+              <div id="form-wrap">
+                <span data-ui="eyebrow">Send a message</span>
+                <h2 data-ui="h2" class="mt-4">Write to <span data-ui="accent">us</span></h2>
+                <form id="contact-form" novalidate class="mt-6 grid gap-5 sm:grid-cols-2">
+                  <div>
+                    <label data-ui="label" for="c-name">Full name</label>
+                    <input data-ui="input" id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name" class="mt-1.5 w-full">
+                    <p id="e-name" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="c-phone">Mobile number</label>
+                    <input data-ui="input" id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXX-XXXXXX" required aria-describedby="e-phone" class="mt-1.5 w-full">
+                    <p id="e-phone" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label data-ui="label" for="c-email">Email</label>
+                    <input data-ui="input" id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email" class="mt-1.5 w-full">
+                    <p id="e-email" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="c-subject">Subject</label>
+                    <select data-ui="input" id="c-subject" name="subject" required aria-describedby="e-subject" class="mt-1.5 w-full">
+                      <option value="">Choose a subject</option>
+                      <option>General enquiry</option>
+                      <option>Appointment help</option>
+                      <option>Surgery cost estimate</option>
+                      <option>Reports &amp; records</option>
+                      <option>Feedback</option>
+                    </select>
+                    <p id="e-subject" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="c-chamber">Preferred chamber</label>
+                    <select data-ui="input" id="c-chamber" name="chamber" class="mt-1.5 w-full"></select>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <div class="flex items-center justify-between">
+                      <label data-ui="label" for="c-message">Message</label>
+                      <span id="c-count" class="text-xs opacity-80" aria-live="polite">0 / 500</span>
+                    </div>
+                    <textarea data-ui="input" id="c-message" name="message" rows="5" maxlength="500" required aria-describedby="e-message" class="mt-1.5 w-full"></textarea>
+                    <p id="e-message" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="flex min-h-[44px] cursor-pointer items-start gap-3 text-sm">
+                      <input id="c-consent" name="consent" type="checkbox" aria-describedby="e-consent" class="mt-1 h-5 w-5 shrink-0 rounded border-line accent-[#1E3A6D]">
+                      <span>I agree that the clinic may contact me about this message. See our <a href="privacy.html" class="font-semibold text-cyan-700 underline">Privacy Policy</a>.</span>
+                    </label>
+                    <p id="e-consent" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <button type="submit" data-ui="btn" class="min-h-[48px]">Send message <span data-icon="arrow-right" class="h-4 w-4"></span></button>
+                  </div>
+                </form>
+              </div>
+              <div id="form-success" class="hidden py-8 text-center" role="status" tabindex="-1">
+                <span data-ui="icon-box" class="mx-auto !h-16 !w-16 motion-safe:animate-float"><span data-icon="check" class="h-8 w-8"></span></span>
+                <h2 data-ui="h2" class="mt-5">Thank you, <span data-ui="accent" id="ok-name">friend</span></h2>
+                <p class="mx-auto mt-3 max-w-md leading-relaxed">Your message has reached our care team. We will reply within one working day, usually sooner.</p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                  <a href="appointment.html" data-ui="btn" class="min-h-[44px]">Book Appointment</a>
+                  <button type="button" id="again" data-ui="btn-outline" class="min-h-[44px]">Send another message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="space-y-5 lg:col-span-5">
+            <div data-reveal="right" class="rounded-xl border border-line bg-ice p-5">
+              <div data-img="about-clinic" data-focus class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-navy"></div>
+              <p class="mt-4 font-heading text-lg font-bold text-navy">Nayan Eye &amp; Vision Clinic</p>
+              <p class="mt-1 text-[15px] leading-relaxed">Calm waiting areas, modern diagnostics and a team that explains every step.</p>
+            </div>
+            <div data-reveal="right" data-delay="100" class="rounded-xl border-2 border-rose-300 bg-rose-50 p-5" role="note">
+              <p class="flex items-center gap-2 font-heading font-bold text-rose-800"><span data-icon="pulse" class="h-5 w-5"></span>Eye emergency</p>
+              <p id="emergency" class="mt-2 text-[15px] leading-relaxed text-rose-900"></p>
+            </div>
+            <div data-reveal="right" data-delay="200" class="rounded-xl border border-line bg-white p-5">
+              <p class="font-heading font-bold text-navy">Follow the clinic</p>
+              <div id="social" class="mt-3 flex flex-wrap gap-2"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Our chambers -->
+    <section data-ui="section section-navy" class="bg-navy">
+      <div data-ui="container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-2xl">
+            <span data-ui="eyebrow" data-reveal>Our chambers</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Visit us <span data-ui="accent">in person</span></h2>
+            <p data-ui="lead" data-reveal class="mt-3">Three chambers across Dhaka and Sylhet.</p>
+          </div>
+          <a href="chambers.html" data-ui="btn-outline" data-reveal class="min-h-[44px]">View all chambers</a>
+        </div>
+        <div id="chamber-cards" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/contact.js" defer></script>
+</body>
+</html>

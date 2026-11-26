@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient Stories | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Read what patients and families say about Dr. Anika Tabassum and the care at Nayan Eye & Vision Clinic.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<!-- data-page values: home about services service-details chambers blog blog-details contact faqs appointment sign-in testimonials 404 terms privacy -->
+<body data-page="testimonials">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-default" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]">
+          <span data-ui="eyebrow" data-reveal>Patient stories</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Trusted by <span data-ui="accent">thousands</span> of families</h1>
+          <p data-ui="lead" data-reveal class="mt-5">Honest words from patients and parents who trusted Dr. Anika Tabassum with their sight, from first check-up to the day vision came back clear.</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-white" class="lg:pt-32">
+      <div data-ui="container">
+        <div class="max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>01 · Rating</span>
+          <h2 data-ui="h2" data-reveal class="mt-4">Rated <span data-ui="accent">4.9</span> by patients</h2>
+        </div>
+        <div data-ui="card" data-reveal class="mt-10 grid items-center gap-8 p-6 sm:p-8 lg:grid-cols-[0.8fr_1.4fr_1fr] lg:gap-10">
+          <div class="text-center lg:text-left">
+            <p class="font-heading text-7xl font-bold text-navy"><span data-count="4.9" data-decimals="1">0</span></p>
+            <div id="rating-stars" class="mt-2 flex justify-center lg:justify-start"></div>
+            <p id="rating-reviews" class="mt-2 text-sm font-medium"></p>
+          </div>
+          <ul id="rating-bars" class="space-y-3" aria-label="Rating distribution"></ul>
+          <div data-focus class="relative overflow-hidden rounded-xl">
+            <div data-img="doctor-listening" data-alt="Dr. Anika Tabassum listening to a patient" data-eager class="aspect-[4/3] w-full"></div>
+            <span class="absolute bottom-3 left-3 rounded-md bg-cyan px-3 py-1.5 font-heading text-xs font-bold text-navy-900">98% would recommend</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-ice" class="overflow-hidden">
+      <div data-ui="container">
+        <div class="max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>02 · Wall of stories</span>
+          <h2 data-ui="h2" data-reveal class="mt-4">Real people, <span data-ui="accent">real</span> results</h2>
+          <p data-ui="lead" data-reveal class="mt-4">Hover to pause and read at your own pace.</p>
+        </div>
+      </div>
+      <div class="mt-10 space-y-6">
+        <div id="mq-one" aria-label="Patient stories, first row"></div>
+        <div id="mq-two" aria-label="Patient stories, second row"></div>
+      </div>
+    </section>
+
+    <section data-ui="section section-white">
+      <div data-ui="container">
+        <div class="max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>03 · All stories</span>
+          <h2 data-ui="h2" data-reveal class="mt-4">Find a story <span data-ui="accent">like yours</span></h2>
+          <p data-ui="lead" data-reveal class="mt-4">Filter by the care patients received.</p>
+        </div>
+        <div id="t-filters" role="group" aria-label="Filter stories by service" class="mt-8 flex flex-wrap gap-2"></div>
+        <p id="t-status" class="sr-only" aria-live="polite"></p>
+        <div id="t-grid" class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+        <div id="t-empty" hidden class="mt-8 rounded-xl border border-line bg-ice p-8 text-center">
+          <p class="font-heading text-lg font-bold text-navy">No stories for this service yet.</p>
+          <p class="mt-1">Choose another filter to keep reading.</p>
+        </div>
+        <div class="mt-8 text-center"><button id="t-more" type="button" data-ui="btn-outline">Load more stories</button></div>
+        <div class="mt-12 flex flex-wrap justify-center gap-3 border-t border-line pt-10">
+          <a href="appointment.html" data-ui="btn">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+          <a href="contact.html" data-ui="btn-outline">Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/pages/testimonials.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Article | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Eye-health article by Dr. Anika Tabassum, Consultant Ophthalmologist.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<!-- data-page values: home about services service-details chambers blog blog-details contact faqs appointment sign-in testimonials 404 terms privacy -->
+<body data-page="blog-details">
+  <div id="app-header"></div>
+  <main id="main">
+    <section data-ui="page-hero" class="bg-navy !pb-12 sm:!pb-14">
+      <div data-ui="container">
+        <div class="max-w-3xl">
+          <div id="post-cat" class="flex flex-wrap items-center gap-3" data-reveal></div>
+          <h1 id="post-title" data-ui="h1" data-reveal class="mt-5">Article not found</h1>
+          <div id="post-meta" class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm opacity-80"></div>
+          <div id="post-author" class="mt-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-white" id="post-section">
+      <div data-ui="container">
+        <div id="post-root"></div>
+      </div>
+    </section>
+
+    <section data-ui="section section-ice" id="more-section" hidden>
+      <div data-ui="container">
+        <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <span data-ui="eyebrow" data-reveal>More to read</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Keep <span data-ui="accent">reading</span></h2>
+          </div>
+          <a href="blog.html" class="inline-flex min-h-[44px] items-center gap-2 font-semibold text-navy hover:text-cyan-700">All articles <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+        </div>
+        <div id="more-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/blog-details.js" defer></script>
+</body>
+</html>

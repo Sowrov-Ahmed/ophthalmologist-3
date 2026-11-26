@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Cataract, retina, glaucoma, LASIK and children’s eye care with Dr. Anika Tabassum at Nayan Eye & Vision Clinic.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="services">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-default" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]">
+          <span data-ui="eyebrow" data-reveal>Our services</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Complete eye care, <span data-ui="accent">under one roof</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5">From a first eye test to advanced surgery, every treatment is planned and performed by Dr. Anika Tabassum and her clinic team, with clear fees and honest advice.</p>
+          <div class="mt-7 flex flex-wrap gap-3" data-reveal>
+            <a href="appointment.html" data-ui="btn" class="inline-flex min-h-[44px] items-center gap-2 px-6 py-3">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+            <a href="#compare" data-ui="btn-outline" class="inline-flex min-h-[44px] items-center gap-2 px-6 py-3">Compare services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Zig-zag list -->
+    <section data-ui="section section-white" class="lg:pt-32" id="list">
+      <div data-ui="container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+          <div class="max-w-2xl">
+            <span data-ui="eyebrow">What we treat</span>
+            <h2 data-ui="h2" class="mt-4">Six services, one <span data-ui="accent">trusted</span> team</h2>
+            <p data-ui="lead" class="mt-3">Each service lists what is included, how long it takes and what it costs, so you know before you visit.</p>
+          </div>
+          <a href="appointment.html" class="inline-flex min-h-[44px] items-center gap-2 font-heading font-semibold text-navy hover:text-cyan-700">Book a consultation <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+        </div>
+        <div id="svc-list" class="mt-12 space-y-16 lg:space-y-24"></div>
+      </div>
+    </section>
+
+    <!-- 02 Compare -->
+    <section data-ui="section section-ice" id="compare">
+      <div data-ui="container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+          <div class="max-w-2xl">
+            <span data-ui="eyebrow">Compare</span>
+            <h2 data-ui="h2" class="mt-4">Services at a <span data-ui="accent">glance</span></h2>
+            <p data-ui="lead" class="mt-3">Find the right starting point in seconds.</p>
+          </div>
+        </div>
+        <div class="mt-10 overflow-hidden rounded-xl border border-line bg-white shadow-soft" data-reveal>
+          <table class="w-full text-left text-sm md:text-base">
+            <caption class="sr-only">Comparison of Nayan Eye &amp; Vision Clinic services by best-for group, duration and starting fee</caption>
+            <thead class="hidden bg-navy text-white md:table-header-group">
+              <tr>
+                <th scope="col" class="px-5 py-4 font-heading font-semibold">Service</th>
+                <th scope="col" class="px-5 py-4 font-heading font-semibold">Best for</th>
+                <th scope="col" class="px-5 py-4 font-heading font-semibold">Duration</th>
+                <th scope="col" class="px-5 py-4 font-heading font-semibold">From</th>
+                <th scope="col" class="px-5 py-4 font-heading font-semibold"><span class="sr-only">Action</span></th>
+              </tr>
+            </thead>
+            <tbody id="svc-compare" class="block md:table-row-group"></tbody>
+          </table>
+        </div>
+        <p class="mt-4 text-sm text-copy" data-reveal>Consultations from ৳1,200. Surgery packages are quoted after examination.</p>
+      </div>
+    </section>
+
+    <!-- 03 How it works -->
+    <section data-ui="section section-navy" id="how" class="bg-navy">
+      <div data-ui="container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+          <div class="max-w-2xl">
+            <span data-ui="eyebrow">How it works</span>
+            <h2 data-ui="h2" class="mt-4">Four simple steps to <span data-ui="accent">clearer</span> vision</h2>
+            <p data-ui="lead" class="mt-3">The same calm process for every patient and every treatment.</p>
+          </div>
+        </div>
+        <ol class="relative mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+          <li aria-hidden="true" class="pointer-events-none absolute left-[12.5%] right-[12.5%] top-7 hidden h-0.5 origin-left bg-cyan-gradient animate-draw-line lg:block"></li>
+          <li class="relative text-center sm:text-left lg:text-center" data-reveal>
+            <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-cyan font-heading text-xl font-bold text-navy-900 sm:mx-0 lg:mx-auto">1</span>
+            <span data-ui="icon-box" class="mx-auto mt-5 inline-flex h-12 w-12 items-center justify-center sm:mx-0 lg:mx-auto"><span data-icon="calendar" class="h-6 w-6"></span></span>
+            <h3 data-ui="h3" class="mt-4">Book</h3>
+            <p class="mt-2 opacity-80">Choose a chamber, day and time online or by phone.</p>
+          </li>
+          <li class="relative text-center sm:text-left lg:text-center" data-reveal data-delay="100">
+            <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-cyan font-heading text-xl font-bold text-navy-900 sm:mx-0 lg:mx-auto">2</span>
+            <span data-ui="icon-box" class="mx-auto mt-5 inline-flex h-12 w-12 items-center justify-center sm:mx-0 lg:mx-auto"><span data-icon="eye" class="h-6 w-6"></span></span>
+            <h3 data-ui="h3" class="mt-4">Examine</h3>
+            <p class="mt-2 opacity-80">A full check of vision, pressure and the back of the eye.</p>
+          </li>
+          <li class="relative text-center sm:text-left lg:text-center" data-reveal data-delay="200">
+            <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-cyan font-heading text-xl font-bold text-navy-900 sm:mx-0 lg:mx-auto">3</span>
+            <span data-ui="icon-box" class="mx-auto mt-5 inline-flex h-12 w-12 items-center justify-center sm:mx-0 lg:mx-auto"><span data-icon="file" class="h-6 w-6"></span></span>
+            <h3 data-ui="h3" class="mt-4">Plan</h3>
+            <p class="mt-2 opacity-80">You receive a clear diagnosis, options and a written cost.</p>
+          </li>
+          <li class="relative text-center sm:text-left lg:text-center" data-reveal data-delay="300">
+            <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-cyan font-heading text-xl font-bold text-navy-900 sm:mx-0 lg:mx-auto">4</span>
+            <span data-ui="icon-box" class="mx-auto mt-5 inline-flex h-12 w-12 items-center justify-center sm:mx-0 lg:mx-auto"><span data-icon="shield" class="h-6 w-6"></span></span>
+            <h3 data-ui="h3" class="mt-4">Follow-up</h3>
+            <p class="mt-2 opacity-80">Scheduled reviews make sure your recovery stays on track.</p>
+          </li>
+        </ol>
+        <div class="mt-12 flex justify-center" data-reveal>
+          <a href="appointment.html" data-ui="btn" class="inline-flex min-h-[44px] items-center gap-2 px-7 py-3">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/services.js" defer></script>
+</body>
+</html>

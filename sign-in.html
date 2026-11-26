@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Sign in or create your Nayan patient account to manage appointments, prescriptions and eye reports.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="sign-in">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="section section-ice" class="flex min-h-[calc(100vh-5rem)] items-center !py-12 lg:!py-16">
+      <div data-ui="container" class="w-full">
+        <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+          <!-- Left -->
+          <div>
+            <span data-ui="eyebrow" data-reveal>Patient portal</span>
+            <h1 data-ui="h1" data-reveal class="mt-5">Your eye care, <span class="text-cyan-700">organised</span></h1>
+            <p data-ui="lead" data-reveal class="mt-4">Keep <span class="font-heading font-bold text-cyan-700" data-rotate="Appointments|Prescriptions|Reports|Reminders">Appointments</span> in one secure place.</p>
+            <ul class="mt-8 space-y-4">
+              <li data-reveal class="flex items-center gap-4"><span data-ui="icon-box"><span data-icon="calendar" class="h-6 w-6"></span></span><span><span class="block font-heading font-bold">Book and reschedule in seconds</span><span class="text-sm text-copy">Pick a chamber, day and time slot.</span></span></li>
+              <li data-reveal data-delay="100" class="flex items-center gap-4"><span data-ui="icon-box"><span data-icon="file" class="h-6 w-6"></span></span><span><span class="block font-heading font-bold">Prescriptions and reports</span><span class="text-sm text-copy">Download them whenever you need.</span></span></li>
+              <li data-reveal data-delay="200" class="flex items-center gap-4"><span data-ui="icon-box"><span data-icon="shield" class="h-6 w-6"></span></span><span><span class="block font-heading font-bold">Private and secure</span><span class="text-sm text-copy">Your records are visible only to you.</span></span></li>
+            </ul>
+            <div data-focus class="relative mt-8 hidden h-72 overflow-hidden rounded-2xl bg-navy bg-plus-dark lg:block"><div data-img="doctor-studio" data-fit="contain" data-eager data-alt="Dr. Anika Tabassum" class="absolute inset-x-0 bottom-0 mx-auto h-full w-full max-w-xs"></div></div>
+          </div>
+
+          <!-- Right -->
+          <div>
+            <div data-ui="card" data-reveal="zoom" class="mx-auto w-full max-w-md bg-white p-6 sm:p-8">
+              <div role="tablist" aria-label="Account" class="grid grid-cols-2 gap-1 rounded-lg bg-ice-2 p-1">
+                <button type="button" role="tab" id="tab-signin" aria-controls="view-signin" class="min-h-[44px] rounded-md font-heading text-sm font-bold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan">Sign in</button>
+                <button type="button" role="tab" id="tab-signup" aria-controls="view-signup" class="min-h-[44px] rounded-md font-heading text-sm font-bold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan">Sign up</button>
+              </div>
+
+              <!-- Sign in -->
+              <div id="view-signin" role="tabpanel" aria-labelledby="tab-signin" class="mt-6">
+                <h2 class="font-heading text-2xl font-bold text-navy">Welcome back</h2>
+                <p class="mt-1 text-sm text-copy">Sign in to manage your care.</p>
+                <form id="form-signin" novalidate class="mt-5 space-y-4">
+                  <div>
+                    <label data-ui="label" for="si-id">Email or mobile number</label>
+                    <input data-ui="input" id="si-id" type="text" autocomplete="username" class="mt-1.5 w-full" aria-describedby="e-si-id">
+                    <p id="e-si-id" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="si-pw">Password</label>
+                    <div class="relative mt-1.5">
+                      <input data-ui="input" id="si-pw" type="password" autocomplete="current-password" class="w-full pr-12" aria-describedby="e-si-pw">
+                      <button type="button" data-toggle="si-pw" aria-label="Show password" aria-pressed="false" class="absolute right-1 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center text-copy hover:text-navy"><span data-icon="eye" class="h-5 w-5"></span></button>
+                    </div>
+                    <p id="e-si-pw" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div class="flex items-center justify-between gap-3">
+                    <label class="flex min-h-[44px] cursor-pointer items-center gap-2 text-sm"><input type="checkbox" class="h-5 w-5 rounded accent-[#1E3A6D]"> Remember me</label>
+                    <a href="#forgot" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-cyan-700 underline">Forgot password?</a>
+                  </div>
+                  <button type="submit" data-ui="btn" class="submit min-h-[48px] w-full justify-center"><span class="label">Sign in</span></button>
+                </form>
+                <p class="mt-5 text-center text-sm">New here? <a href="#signup" class="font-semibold text-cyan-700 underline">Create an account</a></p>
+              </div>
+
+              <!-- Sign up -->
+              <div id="view-signup" role="tabpanel" aria-labelledby="tab-signup" class="mt-6 hidden">
+                <h2 class="font-heading text-2xl font-bold text-navy">Create your account</h2>
+                <p class="mt-1 text-sm text-copy">It takes less than a minute.</p>
+                <form id="form-signup" novalidate class="mt-5 space-y-4">
+                  <div>
+                    <label data-ui="label" for="su-name">Full name</label>
+                    <input data-ui="input" id="su-name" type="text" autocomplete="name" class="mt-1.5 w-full" aria-describedby="e-su-name">
+                    <p id="e-su-name" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="su-phone">Mobile number</label>
+                    <input data-ui="input" id="su-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXX-XXXXXX" class="mt-1.5 w-full" aria-describedby="e-su-phone">
+                    <p id="e-su-phone" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="su-email">Email</label>
+                    <input data-ui="input" id="su-email" type="email" autocomplete="email" class="mt-1.5 w-full" aria-describedby="e-su-email">
+                    <p id="e-su-email" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="su-pw">Password</label>
+                    <div class="relative mt-1.5">
+                      <input data-ui="input" id="su-pw" type="password" autocomplete="new-password" class="w-full pr-12" aria-describedby="e-su-pw meter-label">
+                      <button type="button" data-toggle="su-pw" aria-label="Show password" aria-pressed="false" class="absolute right-1 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center text-copy hover:text-navy"><span data-icon="eye" class="h-5 w-5"></span></button>
+                    </div>
+                    <div class="mt-2 flex items-center gap-2" aria-hidden="true">
+                      <span class="seg h-1.5 flex-1 rounded-full bg-line transition-colors"></span>
+                      <span class="seg h-1.5 flex-1 rounded-full bg-line transition-colors"></span>
+                      <span class="seg h-1.5 flex-1 rounded-full bg-line transition-colors"></span>
+                      <span class="seg h-1.5 flex-1 rounded-full bg-line transition-colors"></span>
+                    </div>
+                    <p id="meter-label" class="mt-1 text-xs font-semibold text-copy" aria-live="polite">Use 8+ characters with letters, numbers and symbols.</p>
+                    <p id="e-su-pw" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label data-ui="label" for="su-pw2">Confirm password</label>
+                    <div class="relative mt-1.5">
+                      <input data-ui="input" id="su-pw2" type="password" autocomplete="new-password" class="w-full pr-12" aria-describedby="e-su-pw2">
+                      <button type="button" data-toggle="su-pw2" aria-label="Show password" aria-pressed="false" class="absolute right-1 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center text-copy hover:text-navy"><span data-icon="eye" class="h-5 w-5"></span></button>
+                    </div>
+                    <p id="e-su-pw2" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <div>
+                    <label class="flex min-h-[44px] cursor-pointer items-start gap-3 text-sm">
+                      <input id="su-terms" type="checkbox" class="mt-1 h-5 w-5 shrink-0 rounded accent-[#1E3A6D]" aria-describedby="e-su-terms">
+                      <span>I agree to the <a href="terms.html" class="font-semibold text-cyan-700 underline">Terms &amp; Conditions</a> and <a href="privacy.html" class="font-semibold text-cyan-700 underline">Privacy Policy</a>.</span>
+                    </label>
+                    <p id="e-su-terms" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <button type="submit" data-ui="btn" class="submit min-h-[48px] w-full justify-center"><span class="label">Create account</span></button>
+                </form>
+                <p class="mt-5 text-center text-sm">Already registered? <a href="#signin" class="font-semibold text-cyan-700 underline">Sign in</a></p>
+              </div>
+
+              <!-- Forgot -->
+              <div id="view-forgot" class="mt-6 hidden">
+                <h2 class="font-heading text-2xl font-bold text-navy">Reset your password</h2>
+                <p class="mt-1 text-sm text-copy">Enter your email or mobile number and we will send a reset link.</p>
+                <form id="form-forgot" novalidate class="mt-5 space-y-4">
+                  <div>
+                    <label data-ui="label" for="fp-id">Email or mobile number</label>
+                    <input data-ui="input" id="fp-id" type="text" autocomplete="username" class="mt-1.5 w-full" aria-describedby="e-fp-id">
+                    <p id="e-fp-id" class="mt-1 hidden text-sm font-medium text-rose-700" role="alert"></p>
+                  </div>
+                  <button type="submit" data-ui="btn" class="submit min-h-[48px] w-full justify-center"><span class="label">Send reset link</span></button>
+                </form>
+                <p id="fp-ok" class="mt-4 hidden rounded-lg bg-cyan-50 p-3 text-sm font-medium text-navy" role="status" tabindex="-1">If an account matches, a reset link is on its way. Please check your inbox or messages.</p>
+                <p class="mt-5 text-center text-sm"><a href="#signin" class="font-semibold text-cyan-700 underline">Back to sign in</a></p>
+              </div>
+
+              <!-- Success -->
+              <div id="view-done" class="mt-6 hidden text-center" role="status" tabindex="-1">
+                <span data-ui="icon-box" class="mx-auto !h-16 !w-16 motion-safe:animate-float"><span data-icon="check" class="h-8 w-8"></span></span>
+                <h2 class="mt-4 font-heading text-2xl font-bold text-navy" id="done-title">You are in</h2>
+                <p class="mt-2 text-sm text-copy">Your eye care is now one tap away.</p>
+                <a href="appointment.html" data-ui="btn" class="mt-6 min-h-[48px] w-full justify-center">Continue to booking <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/sign-in.js" defer></script>
+</body>
+</html>

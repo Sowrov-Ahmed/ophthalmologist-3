@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Details | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Treatment details, fees and chambers for eye care at Nayan Eye & Vision Clinic.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="service-details">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" id="sd-hero" data-banner="banner-default" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]" id="sd-hero-text">
+          <span data-ui="eyebrow">Our services</span>
+          <h1 data-ui="h1" class="mt-5">Loading <span data-ui="accent">service</span></h1>
+          <p data-ui="lead" class="mt-5">Fetching treatment details.</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-white" class="lg:pt-32" id="sd-body">
+      <div data-ui="container">
+        <div id="sd-notfound" class="hidden rounded-xl border border-line bg-ice p-8 text-center sm:p-12">
+          <h2 data-ui="h2">We couldn’t find that service</h2>
+          <p class="mx-auto mt-3 max-w-md text-copy">The link may be out of date. Browse all six services to find the care you need.</p>
+          <a href="services.html" data-ui="btn" class="mt-6 inline-flex min-h-[44px] items-center gap-2 px-6 py-3">View all services <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+        </div>
+        <div id="sd-content" class="grid gap-10 lg:grid-cols-12"></div>
+      </div>
+    </section>
+
+    <section data-ui="section section-ice" id="sd-more" hidden>
+      <div data-ui="container">
+        <div data-scroller>
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+            <div class="max-w-2xl">
+              <span data-ui="eyebrow">More services</span>
+              <h2 data-ui="h2" class="mt-4">Explore other <span data-ui="accent">treatments</span></h2>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" data-prev aria-label="Previous services" data-ui="btn-outline" class="inline-flex h-11 w-11 items-center justify-center"><span data-icon="arrow-left" class="h-5 w-5"></span></button>
+              <button type="button" data-next aria-label="Next services" data-ui="btn-navy" class="inline-flex h-11 w-11 items-center justify-center"><span data-icon="arrow-right" class="h-5 w-5"></span></button>
+            </div>
+          </div>
+          <div data-track id="sd-more-track" class="-mx-4 mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto px-4 pb-4 [scrollbar-width:none]"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/service-details.js" defer></script>
+</body>
+</html>

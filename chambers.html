@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Chambers | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Consult Dr. Anika Tabassum at Nayan Eye & Vision Clinic chambers in Dhaka–Uttara, Dhaka–Mirpur and Sylhet–Upashahar. Days, hours, fees and maps.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="chambers">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-default" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]">
+          <span data-ui="eyebrow" data-reveal>Our chambers</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Care close to <span data-ui="accent">home</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5">Three consulting chambers in Dhaka and Sylhet, each with the same diagnostic equipment and the same unhurried, careful examination.</p>
+          <div data-reveal class="mt-8 flex flex-wrap gap-3">
+            <a href="appointment.html" data-ui="btn" class="min-h-[44px]">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+            <a href="#directory" data-ui="btn-outline" class="min-h-[44px]">See all chambers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Directory -->
+    <section id="directory" data-ui="section section-white" class="lg:pt-32">
+      <div data-ui="container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-2xl">
+            <span data-ui="eyebrow" data-reveal>Directory</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Find your <span data-ui="accent">nearest</span> chamber</h2>
+            <p data-ui="lead" data-reveal class="mt-3">Open the map for directions, check the days that suit you and book in a minute.</p>
+          </div>
+          <a href="contact.html" data-reveal class="inline-flex min-h-[44px] items-center gap-1.5 font-heading text-sm font-bold text-cyan-700">Need help choosing? Contact us <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+        </div>
+        <div id="chamber-list" class="mt-10 space-y-8"></div>
+      </div>
+    </section>
+
+    <!-- 02 Week at a glance -->
+    <section data-ui="section section-ice">
+      <div data-ui="container">
+        <div data-scroller>
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div class="max-w-2xl">
+              <span data-ui="eyebrow" data-reveal>Week at a glance</span>
+              <h2 data-ui="h2" data-reveal class="mt-4">Which day, <span data-ui="accent">which</span> chamber</h2>
+              <p data-ui="lead" data-reveal class="mt-3">Saturday to Friday, with today highlighted.</p>
+            </div>
+            <div class="flex gap-2 lg:hidden">
+              <button type="button" data-prev aria-label="Previous days" data-ui="btn-outline" class="grid h-11 w-11 place-items-center !p-0"><span data-icon="arrow-left" class="h-5 w-5"></span></button>
+              <button type="button" data-next aria-label="Next days" data-ui="btn-outline" class="grid h-11 w-11 place-items-center !p-0"><span data-icon="arrow-right" class="h-5 w-5"></span></button>
+            </div>
+          </div>
+          <div id="week-strip" data-track class="-mx-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] lg:mx-0 lg:grid lg:grid-cols-7 lg:overflow-visible lg:px-0"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Before you visit -->
+    <section data-ui="section section-navy" class="bg-navy">
+      <div data-ui="container">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+          <div class="lg:col-span-6">
+            <div data-reveal="left" class="relative">
+              <div data-img="doctor-hallway" data-focus class="aspect-[21/9] w-full overflow-hidden rounded-xl"></div>
+              <span class="absolute bottom-3 left-3 rounded-lg bg-cyan px-3 py-1.5 font-heading text-xs font-bold text-navy-900">Dr. Anika Tabassum · Ophthalmologist</span>
+            </div>
+            <span data-ui="eyebrow" data-reveal class="mt-10">Before you visit</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Come <span data-ui="accent">prepared</span>, leave reassured</h2>
+            <p data-ui="lead" data-reveal class="mt-3">A few small preparations help us examine your eyes thoroughly in a single visit.</p>
+            <a href="appointment.html" data-ui="btn" data-reveal class="mt-7 min-h-[44px]">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+          </div>
+          <ul class="grid gap-4 sm:grid-cols-2 lg:col-span-6">
+            <li data-reveal data-ui="card" class="!border-white/25 !bg-white/10 p-5">
+              <span data-ui="icon-box"><span data-icon="glasses" class="h-6 w-6"></span></span>
+              <h3 data-ui="h3" class="mt-4 !text-lg">Bring glasses and reports</h3>
+              <p class="mt-2 text-[15px] leading-relaxed">Carry your current glasses, contact lenses, past prescriptions and any eye reports.</p>
+            </li>
+            <li data-reveal data-delay="100" data-ui="card" class="!border-white/25 !bg-white/10 p-5">
+              <span data-ui="icon-box"><span data-icon="clock" class="h-6 w-6"></span></span>
+              <h3 data-ui="h3" class="mt-4 !text-lg">Arrive 10 minutes early</h3>
+              <p class="mt-2 text-[15px] leading-relaxed">Early arrival leaves time for registration and preliminary vision tests.</p>
+            </li>
+            <li data-reveal data-delay="200" data-ui="card" class="!border-white/25 !bg-white/10 p-5">
+              <span data-ui="icon-box"><span data-icon="users" class="h-6 w-6"></span></span>
+              <h3 data-ui="h3" class="mt-4 !text-lg">Bring an escort</h3>
+              <p class="mt-2 text-[15px] leading-relaxed">Dilating drops blur vision for several hours, so please come with a family member or friend.</p>
+            </li>
+            <li data-reveal data-delay="300" data-ui="card" class="!border-white/25 !bg-white/10 p-5">
+              <span data-ui="icon-box"><span data-icon="drop" class="h-6 w-6"></span></span>
+              <h3 data-ui="h3" class="mt-4 !text-lg">Carry diabetes reports</h3>
+              <p class="mt-2 text-[15px] leading-relaxed">Bring recent HbA1c and blood sugar results, and a list of your medicines.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/chambers.js" defer></script>
+</body>
+</html>

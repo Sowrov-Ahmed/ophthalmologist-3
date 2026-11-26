@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Appointment | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Request an appointment with Dr. Anika Tabassum at Uttara, Mirpur or Sylhet. Choose a chamber, day and time in under a minute.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="appointment">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-alt" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]">
+          <span data-ui="eyebrow" data-reveal>Book Appointment</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Reserve your <span data-ui="accent">eye check</span> in a minute</h1>
+          <p data-ui="lead" data-reveal class="mt-5">Pick a chamber, a day and a time. Our team will call to confirm your visit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-ice" class="lg:pt-32">
+      <div data-ui="container">
+        <div class="grid gap-8 lg:grid-cols-12 lg:items-start">
+
+          <!-- Left pane -->
+          <aside class="lg:col-span-5 lg:sticky lg:top-28" aria-label="What happens next" data-reveal="left">
+            <div class="rounded-xl bg-navy-gradient p-6 text-white shadow-lift sm:p-8">
+              <h2 data-ui="h3" class="text-white">What happens next</h2>
+              <ol class="mt-5 space-y-4">
+                <li class="flex items-start gap-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan font-heading font-bold text-navy-900">1</span><p class="opacity-90">We confirm your visit by phone within a few hours.</p></li>
+                <li class="flex items-start gap-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan font-heading font-bold text-navy-900">2</span><p class="opacity-90">Bring your reports, previous prescriptions and current glasses.</p></li>
+                <li class="flex items-start gap-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan font-heading font-bold text-navy-900">3</span><p class="opacity-90">Arrive 10 minutes early so registration never delays your turn.</p></li>
+              </ol>
+              <div data-focus class="mt-6 overflow-hidden rounded-xl"><div data-img="doctor-window" class="aspect-[4/3] w-full"></div></div>
+              <ul class="mt-6 space-y-3 text-sm">
+                <li class="flex items-center gap-3"><span data-icon="phone" class="h-5 w-5 shrink-0 text-cyan"></span><a id="ap-phone" href="tel:+8801715678901" class="min-h-[24px] hover:text-cyan"></a></li>
+                <li class="flex items-center gap-3"><span data-icon="mail" class="h-5 w-5 shrink-0 text-cyan"></span><a id="ap-mail" href="#" class="min-h-[24px] break-all hover:text-cyan"></a></li>
+                <li class="flex items-center gap-3"><span data-icon="clock" class="h-5 w-5 shrink-0 text-cyan"></span><span id="ap-hours"></span></li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Right pane -->
+          <div class="lg:col-span-7" data-reveal="right">
+            <div data-ui="card" class="bg-white" id="ap-card">
+              <form id="ap-form" novalidate class="p-5 sm:p-8" aria-label="Appointment request">
+
+                <fieldset class="border-0 p-0">
+                  <legend class="flex items-center gap-3 font-heading text-xl font-bold text-navy"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-cyan text-base text-navy-900">1</span>Visit</legend>
+                  <p data-ui="label" class="mt-5">Chamber</p>
+                  <div id="ap-chambers" role="radiogroup" aria-label="Chamber" class="mt-2 grid gap-3"></div>
+                  <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                    <div>
+                      <label data-ui="label" for="ap-service">Service</label>
+                      <select id="ap-service" name="service" data-ui="input" class="mt-2 w-full"></select>
+                    </div>
+                    <div>
+                      <p data-ui="label" id="ap-type-l">Visit type</p>
+                      <div class="mt-2 flex gap-3" role="radiogroup" aria-labelledby="ap-type-l">
+                        <label class="relative flex-1"><input type="radio" name="vtype" value="New" checked class="peer sr-only"><span class="flex min-h-[44px] cursor-pointer items-center justify-center rounded-lg border border-line bg-white px-3 font-medium text-navy transition peer-checked:border-cyan peer-checked:bg-cyan-50 peer-focus-visible:ring-2 peer-focus-visible:ring-cyan">New</span></label>
+                        <label class="relative flex-1"><input type="radio" name="vtype" value="Follow-up" class="peer sr-only"><span class="flex min-h-[44px] cursor-pointer items-center justify-center rounded-lg border border-line bg-white px-3 font-medium text-navy transition peer-checked:border-cyan peer-checked:bg-cyan-50 peer-focus-visible:ring-2 peer-focus-visible:ring-cyan">Follow-up</span></label>
+                      </div>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="mt-10 border-0 p-0">
+                  <legend class="flex items-center gap-3 font-heading text-xl font-bold text-navy"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-cyan text-base text-navy-900">2</span>When</legend>
+                  <p data-ui="label" class="mt-5" id="ap-date-l">Date</p>
+                  <div id="ap-dates" role="radiogroup" aria-labelledby="ap-date-l" class="mt-2 flex flex-wrap gap-2"></div>
+                  <p id="ap-date-err" class="mt-1 hidden text-sm font-medium text-red-700" role="alert"></p>
+                  <p data-ui="label" class="mt-5" id="ap-slot-l">Time</p>
+                  <div id="ap-slots" role="radiogroup" aria-labelledby="ap-slot-l" class="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-4"></div>
+                  <p id="ap-slot-err" class="mt-1 hidden text-sm font-medium text-red-700" role="alert"></p>
+                  <p class="mt-2 text-xs text-copy">Struck-through times are already booked.</p>
+                </fieldset>
+
+                <fieldset class="mt-10 border-0 p-0">
+                  <legend class="flex items-center gap-3 font-heading text-xl font-bold text-navy"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-cyan text-base text-navy-900">3</span>You</legend>
+                  <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                    <div>
+                      <label data-ui="label" for="ap-name">Full name</label>
+                      <input id="ap-name" name="name" type="text" autocomplete="name" data-ui="input" class="mt-2 w-full" aria-describedby="ap-name-err">
+                      <p id="ap-name-err" class="mt-1 hidden text-sm font-medium text-red-700"></p>
+                    </div>
+                    <div>
+                      <label data-ui="label" for="ap-phone-in">Mobile number</label>
+                      <input id="ap-phone-in" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" data-ui="input" class="mt-2 w-full" aria-describedby="ap-phone-err">
+                      <p id="ap-phone-err" class="mt-1 hidden text-sm font-medium text-red-700"></p>
+                    </div>
+                    <div>
+                      <label data-ui="label" for="ap-email">Email <span class="font-normal text-copy">(optional)</span></label>
+                      <input id="ap-email" name="email" type="email" autocomplete="email" data-ui="input" class="mt-2 w-full" aria-describedby="ap-email-err">
+                      <p id="ap-email-err" class="mt-1 hidden text-sm font-medium text-red-700"></p>
+                    </div>
+                    <div>
+                      <label data-ui="label" for="ap-age">Age</label>
+                      <input id="ap-age" name="age" type="number" min="0" max="120" inputmode="numeric" data-ui="input" class="mt-2 w-full" aria-describedby="ap-age-err">
+                      <p id="ap-age-err" class="mt-1 hidden text-sm font-medium text-red-700"></p>
+                    </div>
+                  </div>
+                  <div class="mt-4">
+                    <p data-ui="label" id="ap-gender-l">Gender</p>
+                    <div class="mt-2 flex flex-wrap gap-3" role="radiogroup" aria-labelledby="ap-gender-l">
+                      <label class="relative"><input type="radio" name="gender" value="Female" class="peer sr-only"><span class="flex min-h-[44px] cursor-pointer items-center rounded-lg border border-line bg-white px-5 font-medium text-navy transition peer-checked:border-cyan peer-checked:bg-cyan-50 peer-focus-visible:ring-2 peer-focus-visible:ring-cyan">Female</span></label>
+                      <label class="relative"><input type="radio" name="gender" value="Male" class="peer sr-only"><span class="flex min-h-[44px] cursor-pointer items-center rounded-lg border border-line bg-white px-5 font-medium text-navy transition peer-checked:border-cyan peer-checked:bg-cyan-50 peer-focus-visible:ring-2 peer-focus-visible:ring-cyan">Male</span></label>
+                      <label class="relative"><input type="radio" name="gender" value="Other" class="peer sr-only"><span class="flex min-h-[44px] cursor-pointer items-center rounded-lg border border-line bg-white px-5 font-medium text-navy transition peer-checked:border-cyan peer-checked:bg-cyan-50 peer-focus-visible:ring-2 peer-focus-visible:ring-cyan">Other</span></label>
+                    </div>
+                    <p id="ap-gender-err" class="mt-1 hidden text-sm font-medium text-red-700"></p>
+                  </div>
+                  <div class="mt-4">
+                    <label data-ui="label" for="ap-reason">Reason for visit <span class="font-normal text-copy">(optional)</span></label>
+                    <textarea id="ap-reason" name="reason" rows="3" maxlength="300" data-ui="input" class="mt-2 w-full" aria-describedby="ap-count"></textarea>
+                    <p id="ap-count" class="mt-1 text-right text-xs text-copy" aria-live="polite">0 / 300</p>
+                  </div>
+                  <div class="mt-4">
+                    <label class="flex min-h-[44px] cursor-pointer items-start gap-3 text-copy">
+                      <input id="ap-terms" type="checkbox" name="terms" class="mt-1 h-5 w-5 shrink-0 rounded border-line accent-[#1E3A6D]" aria-describedby="ap-terms-err">
+                      <span>I agree to the <a href="terms.html" class="font-semibold text-navy underline hover:text-cyan-700">Terms &amp; Conditions</a> and <a href="privacy.html" class="font-semibold text-navy underline hover:text-cyan-700">Privacy Policy</a>.</span>
+                    </label>
+                    <p id="ap-terms-err" class="hidden text-sm font-medium text-red-700"></p>
+                  </div>
+                </fieldset>
+
+                <div class="sticky bottom-[4.5rem] z-10 -mx-5 mt-8 border-t border-line bg-white px-5 py-4 shadow-soft sm:-mx-8 sm:px-8 lg:bottom-0" aria-live="polite">
+                  <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                    <div class="min-w-0">
+                      <p class="text-xs font-semibold uppercase tracking-wide text-copy">Your booking</p>
+                      <p id="ap-strip" class="truncate font-heading font-semibold text-navy">Select a chamber</p>
+                    </div>
+                    <button type="submit" data-ui="btn" class="inline-flex min-h-[44px] items-center justify-center gap-2 px-6 py-3">Request Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></button>
+                  </div>
+                </div>
+              </form>
+
+              <div id="ap-success" class="hidden p-6 text-center sm:p-10" tabindex="-1" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/appointment.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Dr. Anika Tabassum | Dr. Anika Tabassum, Ophthalmologist</title>
+  <meta name="description" content="Meet Dr. Anika Tabassum, Consultant Ophthalmologist and Cataract Surgeon at Nayan Eye &amp; Vision Clinic: her training, approach, technology and recognition.">
+  <meta name="theme-color" content="#1E3A6D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300C4DF' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="about">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-alt" class="bg-navy">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[56%]">
+          <span data-ui="eyebrow" data-reveal>About the doctor</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Meet <span data-ui="accent">Dr. Anika Tabassum</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5" id="about-summary"></p>
+          <div data-reveal class="mt-8 flex flex-wrap gap-3">
+            <a href="appointment.html" data-ui="btn">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+            <a href="services.html" data-ui="btn-outline">Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Profile -->
+    <section data-ui="section section-white" class="lg:pt-32">
+      <div data-ui="container">
+        <div class="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+          <div data-reveal="left" class="relative">
+            <div data-focus class="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-navy bg-plus-dark">
+              <div aria-hidden="true" class="absolute -bottom-10 -right-16 h-[52%] w-[88%] -skew-x-6 rounded-3xl bg-cyan-gradient opacity-90"></div>
+              <div data-img="doctor-studio" data-fit="contain" data-eager data-alt="Dr. Anika Tabassum, consultant ophthalmologist" class="absolute inset-0"></div>
+              <div class="absolute inset-x-4 bottom-4 rounded-xl bg-white p-4 shadow-lift">
+                <p class="font-heading text-lg font-bold text-navy">Dr. Anika Tabassum</p>
+                <p class="text-sm font-semibold text-cyan-700">MBBS, FCPS · Consultant Ophthalmologist</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span data-ui="eyebrow" data-reveal>01 · Profile</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Careful hands, <span data-ui="accent">clear</span> words</h2>
+            <div id="about-bio" data-reveal class="mt-5 space-y-4 leading-relaxed"></div>
+            <ul id="about-philosophy" class="mt-8 space-y-4"></ul>
+            <div id="about-stats" class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Experience & education -->
+    <section data-ui="section section-ice">
+      <div data-ui="container">
+        <div class="max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>02 · Experience &amp; education</span>
+          <h2 data-ui="h2" data-reveal class="mt-4">Trained at home, <span data-ui="accent">refined</span> abroad</h2>
+          <p data-ui="lead" data-reveal class="mt-4">Twelve years of surgical practice built on rigorous postgraduate training.</p>
+        </div>
+        <div class="mt-12 grid gap-8 lg:grid-cols-2">
+          <div data-ui="card" data-reveal class="p-7 sm:p-8">
+            <h3 data-ui="h3" class="mb-7 flex items-center gap-3"><span data-ui="icon-box" class="h-11 w-11"><span data-icon="award" class="h-5 w-5"></span></span>Work experience</h3>
+            <ol id="tl-work" data-rail class="relative space-y-8"></ol>
+          </div>
+          <div data-ui="card" data-reveal data-delay="100" class="p-7 sm:p-8">
+            <h3 data-ui="h3" class="mb-7 flex items-center gap-3"><span data-ui="icon-box" class="h-11 w-11"><span data-icon="file" class="h-5 w-5"></span></span>Education &amp; degrees</h3>
+            <ol id="tl-edu" data-rail class="relative space-y-8"></ol>
+          </div>
+        </div>
+        <div data-scroller data-reveal class="mt-12">
+          <div class="mb-4 flex items-center justify-between">
+            <h3 data-ui="h3">Career milestones</h3>
+            <div class="flex gap-2 md:hidden">
+              <button type="button" data-prev aria-label="Previous milestone" class="grid h-11 w-11 place-items-center rounded-lg border border-line bg-white text-navy transition hover:border-cyan disabled:opacity-40"><span data-icon="arrow-left" class="h-5 w-5"></span></button>
+              <button type="button" data-next aria-label="Next milestone" class="grid h-11 w-11 place-items-center rounded-lg border border-line bg-white text-navy transition hover:border-cyan disabled:opacity-40"><span data-icon="arrow-right" class="h-5 w-5"></span></button>
+            </div>
+          </div>
+          <div id="about-timeline" data-track class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-5 md:overflow-visible md:px-0"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Approach -->
+    <section data-ui="section section-navy" class="bg-navy overflow-hidden">
+      <div data-ui="container">
+        <div class="max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>03 · My approach</span>
+          <h2 data-ui="h2" data-reveal class="mt-4">Medicine that <span data-ui="accent">listens</span> first</h2>
+          <p data-ui="lead" data-reveal class="mt-4">Three habits shape every consultation, every operation and every follow-up.</p>
+        </div>
+      </div>
+      <div class="mt-12 space-y-6">
+        <div id="mq-approach" aria-label="My approach"></div>
+      </div>
+    </section>
+
+    <!-- 04 Technology & recognition -->
+    <section data-ui="section section-white">
+      <div data-ui="container">
+        <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+          <div data-reveal="left" data-focus class="relative overflow-hidden rounded-3xl">
+            <div data-img="doctor-tablet" data-alt="Dr. Anika Tabassum reviewing scan results on a tablet" class="aspect-[4/3] w-full"></div>
+          </div>
+          <div>
+            <span data-ui="eyebrow" data-reveal>04 · Technology &amp; recognition</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Precise tools, <span data-ui="accent">trusted</span> results</h2>
+            <p data-ui="lead" data-reveal class="mt-4">Modern diagnostics let us find changes early and plan treatment with confidence.</p>
+            <ul id="about-tech" class="mt-7 grid gap-3 sm:grid-cols-2"></ul>
+          </div>
+        </div>
+        <div class="mt-14 grid gap-8 lg:grid-cols-2">
+          <div data-reveal>
+            <h3 data-ui="h3" class="mb-4">Memberships</h3>
+            <ul id="about-members" class="flex flex-wrap gap-2"></ul>
+          </div>
+          <div data-reveal data-delay="100">
+            <h3 data-ui="h3" class="mb-4">Awards</h3>
+            <ul id="about-awards" class="grid gap-3 sm:grid-cols-2"></ul>
+          </div>
+        </div>
+        <div data-reveal data-ui="section-navy" class="dk mt-14 overflow-hidden rounded-xl bg-navy bg-plus-dark p-8 sm:p-10 lg:flex lg:items-center lg:justify-between lg:gap-10">
+          <div>
+            <h2 data-ui="h2">Your sight deserves a <span data-ui="accent">specialist</span></h2>
+            <p class="mt-3 max-w-xl opacity-80">Choose the chamber nearest to you and we will take it from there.</p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-3 lg:mt-0 lg:shrink-0">
+            <a href="appointment.html" data-ui="btn">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+            <a id="about-call" href="tel:+8801700000000" data-ui="btn-outline" class="border-white text-white hover:bg-white hover:text-navy"><span data-icon="phone" class="h-4 w-4"></span><span data-phone>Call us</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/pages/about.js" defer></script>
+</body>
+</html>
